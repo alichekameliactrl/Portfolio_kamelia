@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | ALICHE KAMELIA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <div class="logo">🛡️ ALICHE KAMELIA</div>
+
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ACCUEIL -->
+    <section id="accueil" class="hero">
+
+        <div class="hero-text">
+            <p class="intro">Bonjour, je suis</p>
+
+            <h1>ALICHE<br>KAMELIA</h1>
+
+            <h2>Étudiante en BTS — Passionnée par la cybersécurité</h2>
+
+            <p class="description">
+                Passionnée par la sécurité des systèmes, les réseaux,
+                l'administration Linux et la protection des infrastructures informatiques.
+            </p>
+
+            <a href="#projets" class="btn">Découvrir mes projets</a>
+        </div>
+
+        <div class="hero-icon">
+            🔐
+        </div>
+
+    </section>
+
+    <!-- A PROPOS -->
+    <section id="apropos" class="section">
+
+        <h3>À propos</h3>
+        <h2>Qui suis-je ?</h2>
+
+        <div class="about">
+
+            <div class="about-text">
+
+                <p>
+                    Je m'appelle <strong>ALICHE KAMELIA</strong> et je suis actuellement
+                    étudiante en <strong>BTS</strong>. Passionnée par la cybersécurité,
+                    je m'intéresse particulièrement à la protection des systèmes informatiques,
+                    à la sécurisation des réseaux et à l'administration Linux.
+                </p>
+
+                <p>
+                    À travers mes projets pratiques, j'ai pu découvrir et mettre en œuvre
+                    plusieurs outils et technologies liés à l'infrastructure informatique et à la sécurité,
+                    notamment <strong>VirtualBox</strong>, <strong>Ubuntu</strong>,
+                    <strong>Apache2</strong> et <strong>pfSense</strong>.
+                </p>
+
+                <p>
+                    Ces projets m'ont permis de mieux comprendre le fonctionnement des machines
+                    virtuelles, la configuration réseau, le déploiement d'un serveur web
+                    et la mise en place d'un pare-feu pour sécuriser un environnement informatique.
+                </p>
+
+                <p>
+                    J'aime apprendre de nouvelles technologies, résoudre des problèmes techniques
+                    et progresser dans le domaine de la cybersécurité à travers des projets concrets.
+                    Mon objectif est de continuer à développer mes compétences afin d'évoluer
+                    dans les métiers liés aux systèmes, aux réseaux et à la sécurité informatique.
+                </p>
+
+            </div>
+
+            <div class="about-info">
+
+                <div class="info-box">
+                    <h4>🎓 Formation</h4>
+                    <p>Étudiante en BTS</p>
+                </div>
+
+                <div class="info-box">
+                    <h4>💻 Domaine d'intérêt</h4>
+                    <p>Cybersécurité, réseaux et systèmes</p>
+                </div>
+
+                <div class="info-box">
+                    <h4>🛠️ Technologies</h4>
+                    <p>Linux, VirtualBox, Apache2, pfSense</p>
+                </div>
+
+                <div class="info-box">
+                    <h4>🎯 Objectif</h4>
+                    <p>Développer mes compétences et évoluer dans la cybersécurité.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- COMPETENCES -->
+    <section id="competences" class="section">
+
+        <h3>Compétences</h3>
+        <h2>Mes compétences</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">💻</div>
+                <h4>Systèmes</h4>
+                <p>Ubuntu, Linux, VirtualBox</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🌐</div>
+                <h4>Réseaux</h4>
+                <p>NAT, LAN, WAN, Host-Only</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🛡️</div>
+                <h4>Sécurité</h4>
+                <p>pfSense, pare-feu, filtrage réseau</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🧰</div>
+                <h4>Outils</h4>
+                <p>Apache2, terminal Linux, SSL</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="section">
+
+        <h3>Projets</h3>
+        <h2>Mes projets</h2>
+
+        <div class="projects">
+
+            <!-- PROJET PFSENSE -->
+            <div class="project">
+
+                <img src="pfsense/dashboard.png" alt="Dashboard pfSense" class="main-img">
+
+                <span>PARE-FEU</span>
+
+                <h4>Configuration d’un pare-feu pfSense</h4>
+
+                <p>
+                    Installation et configuration de pfSense sous VirtualBox avec deux interfaces
+                    réseau, accès à l’interface web, réinitialisation du mot de passe administrateur
+                    et vérification du tableau de bord.
+                </p>
+
+                <div class="project-list">
+                    <p>✔ Création de la machine virtuelle pfSense</p>
+                    <p>✔ Configuration réseau NAT et Host-Only</p>
+                    <p>✔ Accès à l’interface web pfSense</p>
+                    <p>✔ Vérification du Dashboard</p>
+                </div>
+
+                <div class="gallery">
+                    <img src="pfsense/login-page.png" alt="Page de connexion pfSense">
+                    <img src="pfsense/pfsense-reseau.png" alt="Configuration réseau pfSense">
+                    <img src="pfsense/pfsense-console.png" alt="Console pfSense">
+                    <img src="pfsense/reset-admin-password.png" alt="Réinitialisation mot de passe pfSense">
+                </div>
+
+            </div>
+
+            <!-- PROJET UBUNTU APACHE -->
+            <div class="project">
+
+                <img src="ubuntu-apache/apache-default-page.png" alt="Apache2 Default Page" class="main-img">
+
+                <span>SERVEUR WEB</span>
+
+                <h4>Déploiement Ubuntu + Apache</h4>
+
+                <p>
+                    Création d’une machine virtuelle Ubuntu, configuration du réseau,
+                    installation du serveur Apache2, vérification du service et configuration
+                    d’un certificat SSL auto-signé.
+                </p>
+
+                <div class="project-list">
+                    <p>✔ Configuration de la machine virtuelle Ubuntu</p>
+                    <p>✔ Installation et démarrage d’Apache2</p>
+                    <p>✔ Vérification du service avec systemctl</p>
+                    <p>✔ Test de la page web Apache</p>
+                    <p>✔ Configuration d’un certificat SSL</p>
+                </div>
+
+                <div class="gallery">
+                    <img src="ubuntu-apache/configuration-ubuntu-stockage.png" alt="Stockage Ubuntu">
+                    <img src="ubuntu-apache/configuration-ubuntu-reseau.png" alt="Réseau Ubuntu">
+                    <img src="ubuntu-apache/apache-status.png" alt="Statut Apache2">
+                    <img src="ubuntu-apache/certificat-ssl.png" alt="Certificat SSL Apache">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+
+        <h3>Contact</h3>
+        <h2>Me contacter</h2>
+
+        <div class="contact-box">
+            <p>📧 Email : alichekamelia2020@gmail.com</p>
+            
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 ALICHE KAMELIA — Portfolio cybersécurité</p>
+    </footer>
+
+    <!-- MODAL IMAGE -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage" alt="Image agrandie">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
